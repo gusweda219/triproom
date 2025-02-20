@@ -6,7 +6,11 @@ export const SuccessStories = () => {
       <div className="relative min-h-[620px] bg-[url(/assets/images/success-stories-bg.jpeg)] bg-cover after:content-[''] after:absolute after:inset-0 after:bg-black/60 flex flex-col items-center justify-center p-4 rounded-2xl overflow-clip">
         <div className="relative z-10 space-y-4">
           <h2 className="text-4xl md:text-6xl text-white text-center">
-            Success <span className="italic">Stories</span> from Our Clients
+            Success{" "}
+            <span className="italic font-[family-name:var(--font-playfair-display)]">
+              Stories
+            </span>{" "}
+            from Our Clients
           </h2>
           <div className="flex flex-col items-center [&>p]: text-white [& > p]: text-center">
             <p>

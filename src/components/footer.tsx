@@ -9,7 +9,7 @@ const items = [
   },
   {
     icon: MapPinIcon,
-    text: "Jl. Tukad Ayung No.5, Panjer, Denpasar Selatan, Kota Denpasar, Bali 80234",
+    text: "Jl. Kebo Iwa Utara Gang Panda No. 6-7, Denpasar Utara, Denpasar, Bali 80361",
   },
   {
     icon: MailIcon,
