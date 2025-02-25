@@ -1,9 +1,10 @@
 import { Footer } from "@/components/footer";
 import { Hero } from "@/components/hero";
 import { NavBar } from "@/components/nav-bar";
-import { Package } from "@/components/package";
-import { SuccessStories } from "@/components/success-stories";
-import { Value } from "@/components/value";
+import { OurContributions } from "@/components/our-contributions";
+import { OurService } from "@/components/our-service";
+import { OurBeginning } from "@/components/our-beginning";
+import { OurValues } from "@/components/our-values";
 import React from "react";
 
 const Page = () => {
@@ -12,9 +13,10 @@ const Page = () => {
       <NavBar />
       <div className="space-y-8">
         <Hero />
-        <Value />
-        <Package />
-        <SuccessStories />
+        <OurValues />
+        <OurBeginning />
+        <OurService />
+        <OurContributions />
         <Footer />
       </div>
     </>

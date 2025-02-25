@@ -7,20 +7,20 @@ import React, { useEffect, useState } from "react";
 
 const menus = [
   {
-    title: "Trip",
-    url: "#",
+    title: "Values",
+    url: "#values",
   },
   {
-    title: "Destination",
-    url: "#",
+    title: "Beginning",
+    url: "#beginning",
   },
   {
-    title: "About",
-    url: "#",
+    title: "Service",
+    url: "#service",
   },
   {
-    title: "Contact",
-    url: "#",
+    title: "Contributions",
+    url: "#contributions",
   },
 ];
 
