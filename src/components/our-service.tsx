@@ -71,9 +71,9 @@ const items = [
     content: (
       <div className="space-y-4">
         <p>
-          JAM ASIA PROPERTI Hospitality Management has a depth of sales and
-          marketing talent at the corporate office that provides direct support
-          to our hotels.
+          Triproom Hospitality Management has a depth of sales and marketing
+          talent at the corporate office that provides direct support to our
+          hotels.
         </p>
         <p>
           We believe that our revenue growth year-after-year is enriched by

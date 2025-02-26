@@ -36,8 +36,8 @@ export const OurContributions = () => {
           </span>
         </h2>
         <p className="w-full lg:max-w-md">
-          JAM ASIA PROPERTI managing revenue source and maintain Operating
-          Expenses align with GOP % according to ROI, ROA, and ROE
+          Triproom managing revenue source and maintain Operating Expenses align
+          with GOP % according to ROI, ROA, and ROE
         </p>
       </div>
       <div className="grid md:grid-cols-2 items-center">
